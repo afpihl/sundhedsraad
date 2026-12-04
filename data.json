@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-04",
     "dataVersion": "0.1.0",
     "note": "Fuldt datasæt for Region Østdanmark er verificeret via de officielle første referater (januar 2026). Region Nordjylland, Midtjylland og Syddanmark er delvis udfyldt — tilføj flere referater for at komplettere.",
     "sources": [
@@ -29,7 +29,7 @@
         "url": "https://lex.dk/sundhedsr%C3%A5d"
       }
     ],
-    "lastScrapeRun": "2026-12-03T04:35:09.943371+00:00"
+    "lastScrapeRun": "2026-12-04T05:43:26.863237+00:00"
   },
   "economy": {
     "headline": "325 mio. kr. i 2026 — op mod 2 mia. kr. årligt i 2030",
@@ -1937,6 +1937,14 @@
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-horelsen/snart-kan-peder-mode-laegen-i-varmestuen"
         },
         {
+          "title": "Ord du møder på sygehuset",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/ord-du-moder-pa-sygehuset"
+        },
+        {
+          "title": "Når kunsten møder mennesket bag diagnosen",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/nar-kunsten-moder-mennesket-bag-diagnosen"
+        },
+        {
           "title": "Region Syddanmarks politik og handleplan for LGBTQ+ personers møde med sundhedsvæsenet",
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/strategier-pejlemaerker-og-politikker-for-regionen/region-syddanmarks-politik-og-handleplan-for-lgbtq-personers-mode-med-sundhedsvaesenet"
         },
@@ -1947,14 +1955,6 @@
         {
           "title": "Spørgetid ved regionsrådets møder",
           "url": "https://regionsyddanmark.dk/politik/borgerinddragelse-og-indflydelse/sporgetid-ved-regionsradets-moder"
-        },
-        {
-          "title": "Dagsordener og referater for politiske udvalg",
-          "url": "https://regionsyddanmark.dk/politik/dagsordener-og-referater-for-politiske-udvalg"
-        },
-        {
-          "title": "Mødekalender for Sundhedsråd Fyn",
-          "url": "https://regionsyddanmark.dk/politik/politiske-udvalg-og-hverv/sundhedsrad-fyn/modekalender-for-sundhedsrad-fyn"
         }
       ]
     },
@@ -2105,6 +2105,14 @@
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-horelsen/snart-kan-peder-mode-laegen-i-varmestuen"
         },
         {
+          "title": "Ord du møder på sygehuset",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/ord-du-moder-pa-sygehuset"
+        },
+        {
+          "title": "Når kunsten møder mennesket bag diagnosen",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/nar-kunsten-moder-mennesket-bag-diagnosen"
+        },
+        {
           "title": "Region Syddanmarks politik og handleplan for LGBTQ+ personers møde med sundhedsvæsenet",
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/strategier-pejlemaerker-og-politikker-for-regionen/region-syddanmarks-politik-og-handleplan-for-lgbtq-personers-mode-med-sundhedsvaesenet"
         },
@@ -2115,14 +2123,6 @@
         {
           "title": "Spørgetid ved regionsrådets møder",
           "url": "https://regionsyddanmark.dk/politik/borgerinddragelse-og-indflydelse/sporgetid-ved-regionsradets-moder"
-        },
-        {
-          "title": "Dagsordener og referater for politiske udvalg",
-          "url": "https://regionsyddanmark.dk/politik/dagsordener-og-referater-for-politiske-udvalg"
-        },
-        {
-          "title": "Mødekalender for Sundhedsråd Fyn",
-          "url": "https://regionsyddanmark.dk/politik/politiske-udvalg-og-hverv/sundhedsrad-fyn/modekalender-for-sundhedsrad-fyn"
         }
       ]
     },
@@ -2273,6 +2273,14 @@
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-horelsen/snart-kan-peder-mode-laegen-i-varmestuen"
         },
         {
+          "title": "Ord du møder på sygehuset",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/ord-du-moder-pa-sygehuset"
+        },
+        {
+          "title": "Når kunsten møder mennesket bag diagnosen",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/nar-kunsten-moder-mennesket-bag-diagnosen"
+        },
+        {
           "title": "Region Syddanmarks politik og handleplan for LGBTQ+ personers møde med sundhedsvæsenet",
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/strategier-pejlemaerker-og-politikker-for-regionen/region-syddanmarks-politik-og-handleplan-for-lgbtq-personers-mode-med-sundhedsvaesenet"
         },
@@ -2283,14 +2291,6 @@
         {
           "title": "Spørgetid ved regionsrådets møder",
           "url": "https://regionsyddanmark.dk/politik/borgerinddragelse-og-indflydelse/sporgetid-ved-regionsradets-moder"
-        },
-        {
-          "title": "Dagsordener og referater for politiske udvalg",
-          "url": "https://regionsyddanmark.dk/politik/dagsordener-og-referater-for-politiske-udvalg"
-        },
-        {
-          "title": "Mødekalender for Sundhedsråd Fyn",
-          "url": "https://regionsyddanmark.dk/politik/politiske-udvalg-og-hverv/sundhedsrad-fyn/modekalender-for-sundhedsrad-fyn"
         }
       ]
     },
@@ -2423,6 +2423,14 @@
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-horelsen/snart-kan-peder-mode-laegen-i-varmestuen"
         },
         {
+          "title": "Ord du møder på sygehuset",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/ord-du-moder-pa-sygehuset"
+        },
+        {
+          "title": "Når kunsten møder mennesket bag diagnosen",
+          "url": "https://regionsyddanmark.dk/om-region-syddanmark/presse-og-nyheder/magasinet-sund-i-syd/tema-om-sundhedsreformen/nar-kunsten-moder-mennesket-bag-diagnosen"
+        },
+        {
           "title": "Region Syddanmarks politik og handleplan for LGBTQ+ personers møde med sundhedsvæsenet",
           "url": "https://regionsyddanmark.dk/om-region-syddanmark/strategier-pejlemaerker-og-politikker-for-regionen/region-syddanmarks-politik-og-handleplan-for-lgbtq-personers-mode-med-sundhedsvaesenet"
         },
@@ -2433,14 +2441,6 @@
         {
           "title": "Spørgetid ved regionsrådets møder",
           "url": "https://regionsyddanmark.dk/politik/borgerinddragelse-og-indflydelse/sporgetid-ved-regionsradets-moder"
-        },
-        {
-          "title": "Dagsordener og referater for politiske udvalg",
-          "url": "https://regionsyddanmark.dk/politik/dagsordener-og-referater-for-politiske-udvalg"
-        },
-        {
-          "title": "Mødekalender for Sundhedsråd Fyn",
-          "url": "https://regionsyddanmark.dk/politik/politiske-udvalg-og-hverv/sundhedsrad-fyn/modekalender-for-sundhedsrad-fyn"
         }
       ]
     }
