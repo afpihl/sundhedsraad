@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-18",
     "dataVersion": "0.1.0",
     "note": "Fuldt datasæt for Region Østdanmark er verificeret via de officielle første referater (januar 2026). Region Nordjylland, Midtjylland og Syddanmark er delvis udfyldt — tilføj flere referater for at komplettere.",
     "sources": [
@@ -29,7 +29,7 @@
         "url": "https://lex.dk/sundhedsr%C3%A5d"
       }
     ],
-    "lastScrapeRun": "2026-12-17T11:26:57.423107+00:00"
+    "lastScrapeRun": "2026-12-18T10:56:34.578536+00:00"
   },
   "economy": {
     "headline": "325 mio. kr. i 2026 — op mod 2 mia. kr. årligt i 2030",
@@ -1235,11 +1235,15 @@
           "url": "https://www.rm.dk/politik/udvalg-og-modefora/"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Aarhus (forberedende)",
+          "title": "Se dagsordener og referater for Sundhedsråd Aarhus",
+          "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=9baf4949-d5b4-4348-a9e8-b0fa0071e57a"
+        },
+        {
+          "title": "Se dagsordener og referater for Sundhedsråd Aarhus (forberedende) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=0788a937-0235-4348-8977-ccd7a310b18d"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Aarhus (særligt udvalg)",
+          "title": "Se dagsordener og referater for Sundhedsråd Aarhus (særligt udvalg) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=a34cb00e-d3c2-42fb-9978-833aa5e1ccca"
         }
       ]
@@ -1478,11 +1482,15 @@
           "url": "https://www.rm.dk/politik/udvalg-og-modefora/"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Kronjylland (forberedende)",
+          "title": "Se dagsordener og referater for Sundhedsråd Kronjylland",
+          "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=5c6b1fa5-2c80-4349-a9c8-b5605faeded8"
+        },
+        {
+          "title": "Se dagsordener og referater for Sundhedsråd Kronjylland (forberedende) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=296d8b21-9333-4b56-a59b-c1904f10f395"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Kronjylland (særligt udvalg)",
+          "title": "Se dagsordener og referater for Sundhedsråd Kronjylland (særligt udvalg) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=ecf89ba0-c546-490e-9aef-5a4c140706b5"
         }
       ]
@@ -1597,11 +1605,15 @@
           "url": "https://www.rm.dk/politik/udvalg-og-modefora/"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Midt (forberedende)",
+          "title": "Se dagsordener og referater for Sundhedsråd Midt",
+          "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=867d073d-a161-4a5b-8ddb-93f4663e42e4"
+        },
+        {
+          "title": "Se dagsordener og referater for Sundhedsråd Midt (forberedende) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=5b70fabc-5a6b-45f4-9f66-9f4609753a9c"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Midt (særligt udvalg)",
+          "title": "Se dagsordener og referater for Sundhedsråd Midt (særligt udvalg) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=8ba087a4-e670-41ec-99cd-b3fc9e5bfa43"
         }
       ]
@@ -1743,11 +1755,15 @@
           "url": "https://www.rm.dk/politik/udvalg-og-modefora/"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Vestjylland (forberedende)",
+          "title": "Se dagsordener og referater for Sundhedsråd Vestjylland",
+          "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=f58ad61f-1ba1-4251-ba85-955bc18f5021"
+        },
+        {
+          "title": "Se dagsordener og referater for Sundhedsråd Vestjylland (forberedende) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=e21e6b06-3091-43fd-9d4d-e9331cacfe45"
         },
         {
-          "title": "Se dagsordener og referater for Sundhedsråd Vestjylland (særligt udvalg)",
+          "title": "Se dagsordener og referater for Sundhedsråd Vestjylland (særligt udvalg) (2026)",
           "url": "https://dagsorden.rm.dk/?request.kriterie.udvalgId=c79e1f22-cb42-444b-afcc-591f35a982fb"
         }
       ]
