@@ -1,4 +1,4 @@
-=== Referat-scraper startet 2026-12-24T12:07:34 ===
+=== Referat-scraper startet 2026-12-25T11:56:25 ===
 
 [hovedstaden] Sundhedsråd Hovedstaden  →  adapter: dagsorden_dk
   ~ API svarede ikke — prøver HTML-fallback
